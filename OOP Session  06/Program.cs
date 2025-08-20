@@ -73,44 +73,44 @@ namespace OOP_Session__06
             #endregion
 
             #region Third Project:
-            Console.WriteLine("Enter user type (Regular / Premium / Guest): ");
-            string userType = Console.ReadLine();
+            //Console.WriteLine("Enter user type (Regular / Premium / Guest): ");
+            //string userType = Console.ReadLine();
 
-            User user;
-            if (userType.Equals("Regular", StringComparison.OrdinalIgnoreCase))
-            {
-                user = new RegularUser("Regular Customer");
-            }
-            else if (userType.Equals("Premium", StringComparison.OrdinalIgnoreCase))
-            {
-                user = new PremiumUser("Premium Customer");
-            }
-            else
-            {
-                user = new GuestUser("Guest Customer");
-            }
+            //User user;
+            //if (userType.Equals("Regular", StringComparison.OrdinalIgnoreCase))
+            //{
+            //    user = new RegularUser("Regular Customer");
+            //}
+            //else if (userType.Equals("Premium", StringComparison.OrdinalIgnoreCase))
+            //{
+            //    user = new PremiumUser("Premium Customer");
+            //}
+            //else
+            //{
+            //    user = new GuestUser("Guest Customer");
+            //}
 
-            Console.Write("Enter product price: ");
-            decimal price = Convert.ToDecimal(Console.ReadLine());
+            //Console.Write("Enter product price: ");
+            //decimal price = Convert.ToDecimal(Console.ReadLine());
 
-            Console.Write("Enter quantity: ");
-            int quantity = Convert.ToInt32(Console.ReadLine());
+            //Console.Write("Enter quantity: ");
+            //int quantity = Convert.ToInt32(Console.ReadLine());
 
-            Discount discount = user.GetDiscount();
-            decimal discountAmount = 0;
+            //Discount discount = user.GetDiscount();
+            //decimal discountAmount = 0;
 
-            if (discount != null)
-            {
-                discountAmount = discount.CalculateDiscount(price, quantity);
-            }
+            //if (discount != null)
+            //{
+            //    discountAmount = discount.CalculateDiscount(price, quantity);
+            //}
 
-            decimal totalPrice = price * quantity;
-            decimal finalPrice = totalPrice - discountAmount;
+            //decimal totalPrice = price * quantity;
+            //decimal finalPrice = totalPrice - discountAmount;
 
-            Console.WriteLine($"\nUser Type: {user.Name}");
-            Console.WriteLine($"Original Price: {totalPrice}");
-            Console.WriteLine($"Discount Applied: {discountAmount}");
-            Console.WriteLine($"Final Price: {finalPrice}");
+            //Console.WriteLine($"\nUser Type: {user.Name}");
+            //Console.WriteLine($"Original Price: {totalPrice}");
+            //Console.WriteLine($"Discount Applied: {discountAmount}");
+            //Console.WriteLine($"Final Price: {finalPrice}");
             #endregion
         }
     }
